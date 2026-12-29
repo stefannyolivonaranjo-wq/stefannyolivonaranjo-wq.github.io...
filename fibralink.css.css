@@ -1,0 +1,170 @@
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF4F8;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: #A65AA8;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.encabezado h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-cuerpo {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+}
+
+.principal {
+    flex: 3;
+}
+
+.seccion {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #E6D6FA;
+}
+
+.seccion h2 {
+    color: #A65AA8;
+    margin-bottom: 15px;
+}
+
+/* TARJETAS */
+.tarjeta {
+    background-color: #FCE4EF;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 5px solid #D77BA8;
+    border-radius: 8px;
+}
+
+.tarjeta h3,
+.tarjeta h2 {
+    color: #A65AA8;
+}
+
+.precio {
+    color: #A33D79;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* LISTAS */
+.tarjeta ul {
+    margin-left: 25px;
+}
+
+/* TABLA */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla th {
+    background-color: #A65AA8;
+    color: white;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid #E6D6FA;
+    padding: 12px;
+    text-align: center;
+}
+
+.tabla tr:nth-child(even) {
+    background-color: #FCE4EF;
+}
+
+/* FORMULARIO */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    padding: 10px;
+    border: 1px solid #D77BA8;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: #FFF4F8;
+}
+
+/* BOTÓN */
+.boton {
+    background-color: #D77BA8;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.boton:hover {
+    background-color: #A65AA8;
+}
+
+/* BARRA LATERAL */
+.lateral {
+    flex: 1;
+    background-color: #EEDDF7;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.lateral h3 {
+    color: #A65AA8;
+    margin-bottom: 15px;
+}
+
+/* PIE DE PÁGINA */
+.pie {
+    background-color: #A65AA8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 768px) {
+    .contenedor-cuerpo {
+        flex-direction: column;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .tabla {
+        font-size: 12px;
+    }
+}
